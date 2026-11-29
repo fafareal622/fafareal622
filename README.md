@@ -1,18 +1,18 @@
 # welcome to my github bradar
 
 ## About Me  
-I have about 3 years of programming experience, starting from luau, to python and much more languages. 
+I have about 3 years of programming experience, starting with Luau, to Python and many more languages. 
 I also have experience in reverse engineering through decompiling ROBLOX games.
 
 ## Current projects
 - other private projects I won't reveal yet
 
 ## AI Use Disclaimer
-I'm an AI assisted developer, so if you don't want me to contribute it's fine, but please don't DM me, comment on my PRs solely to complain about my use of AI, or harass me because i used AI on my contributions. 
+I use AI, and I review and test its output. You're free to reject AI-assisted contributions to your project. Do not use my PRs, issues or DMs to harass me about it.
 
-Thank you.
+I have been harassed before for stating facts about AI. Serious harassment will be documented and reported to the platform and, where appropriate, the authorities.
 
-(ps: the AI disclaimer is absolutely necessary because of SOME people will attack me for using even one drop of AI in their open source repo.)
+Thank you for reading.
 
 ---
 ## my contacts/socials
