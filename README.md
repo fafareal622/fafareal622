@@ -25,29 +25,28 @@ I'm mostly interested in projects where I can learn something new, break somethi
 Most of what I'm currently working on is either experimental or private.
 
 - Various private projects I won't reveal yet 👀
-- Random experiments that may or may not become actual projects
-- Reverse engineering and OS-related tinkering
+- Random experiments that may or may not become actual projects, and etc
 
-Some of these might eventually end up here when they're ready.
+wen eta? when its ready
 
 ## AI Use Disclaimer
 
-I use AI as part of my development workflow, and I review and test its output.
+I use AI as part of my development workflow, and I review and test its output responsibly.
 
 You're completely free to reject AI-assisted contributions to your project. However, please don't use my PRs, issues, or DMs to harass me over my use of AI.
 
 I've previously been harassed for discussing and stating facts about AI. Serious harassment will be documented and reported to the platform and, where appropriate, the relevant authorities.
 
-If you have an actual problem with something I've contributed, criticize the code. I'm perfectly fine with technical criticism, bug reports, reviews, and disagreements.
+If you have an actual problem with something I've contributed, criticize the implementation. I'm perfectly fine with technical criticism, bug reports, reviews, and disagreements about my implementation.
 
-Thanks for reading.
+thanks for reading
 
 ---
 
 ## Contacts / Socials
 
-**Discord:** `billy2002`
-**twitter (i refuse to call it X because it sucks and sounds like an 18+ platform)** [fafareal622](https://x.com/fafareal622)
+- **Discord:** `billy2002`
+- **twitter (i refuse to call it X because it sucks and sounds like an 18+ platform)** [fafareal622](https://x.com/fafareal622)
 
 ## My Current Devices
 
