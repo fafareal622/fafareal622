@@ -17,3 +17,10 @@ Thank you for reading.
 ---
 ## my contacts/socials
 discord: billy2002
+
+## My Current Devices
+
+📱iPhone 17 Pro (Main)
+💻MacBook Pro 13-inch M1 (2020)
+ iPad Air 2025 13-inch
+⌚️Apple Watch Series 11 42mm
