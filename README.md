@@ -47,8 +47,7 @@ Thanks for reading.
 ## Contacts / Socials
 
 **Discord:** `billy2002`
-
-Feel free to contact me about one of my projects or something technical. Please don't spam me.
+**twitter (i refuse to call it X because it sucks and sounds like an 18+ platform)** [fafareal622](https://x.com/fafareal622)
 
 ## My Current Devices
 
