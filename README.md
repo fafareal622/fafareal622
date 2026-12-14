@@ -24,3 +24,5 @@ discord: billy2002
 💻MacBook Pro 13-inch M1 (2020)
  iPad Air 2025 13-inch
 ⌚️Apple Watch Series 11 42mm
+
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=fafareal622)](https://github.com/stats-organization/github-stats-extended)
